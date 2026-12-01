@@ -1,0 +1,11 @@
+project: savantenvs/ns-3-dev-git
+target: fuzz_uan_modes
+
+cmds:
+  - cmd: /mayhem/fuzz_uan_modes
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_uan_modes/testsuite
